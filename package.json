@@ -1,0 +1,52 @@
+{
+  "name": "dockerfile-security-guard",
+  "displayName": "Dockerfile & Compose Security Guard",
+  "description": "100% offline Dockerfile & Docker Compose security, image-bloat, and size auditor. Inline diagnostics, A-F grade badge, and actionable fix hints.",
+  "version": "1.0.0",
+  "publisher": "soldevtools",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "docker",
+    "dockerfile",
+    "docker-compose",
+    "security",
+    "linter",
+    "devops",
+    "containers",
+    "image-size",
+    "audit"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tlf2232003-lgtm/vscode-dockerfile-security-guard"
+  },
+  "activationEvents": [
+    "onLanguage:dockerfile",
+    "onLanguage:dockercompose",
+    "onLanguage:yaml"
+  ],
+  "main": "./extension.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "dockerfileSecurityGuard.showAuditSummary",
+        "title": "Dockerfile Security Guard: Show Audit Summary"
+      },
+      {
+        "command": "dockerfileSecurityGuard.openBrowserChecker",
+        "title": "Dockerfile Security Guard: Open Browser Checker"
+      }
+    ]
+  }
+}
